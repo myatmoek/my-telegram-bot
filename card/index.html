@@ -1,0 +1,281 @@
+<!DOCTYPE html><html lang="my"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>KM Channel ကဒ်ရောင်း</title>
+<style>
+*{box-sizing:border-box;font-family:system-ui,"Noto Sans Myanmar",sans-serif}
+body{margin:0;background:#1a0b10;color:#fff}
+header{background:linear-gradient(135deg,#5b0f1d,#8a1530);padding:14px;text-align:center;border-bottom:3px solid #d4af37}
+header img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid #d4af37}
+h1{margin:6px 0 2px;font-size:20px;color:#ffd970}.sub{font-size:12px;opacity:.85}
+.tabs{display:flex;gap:8px;padding:12px}.tabs button{flex:1;padding:11px;border-radius:12px;border:1px solid #d4af37;background:transparent;color:#ffd970;font-weight:700;font-size:15px}
+.tabs button.on{background:#d4af37;color:#3a0a14}
+main{padding:0 12px 30px}.card{background:#2a121b;border:1px solid #6b2438;border-radius:16px;padding:14px;margin-bottom:12px}
+.card img{width:100%;border-radius:12px;display:block}
+.price{font-size:22px;font-weight:800;color:#ffd970}.meta{opacity:.85;font-size:13px;margin:4px 0 10px}
+button.act{width:100%;padding:13px;border:0;border-radius:12px;background:#d4af37;color:#3a0a14;font-weight:800;font-size:16px;margin-top:8px}
+button.act:disabled{background:#555;color:#bbb}button.act{touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer;position:relative;z-index:2}.status{margin-top:10px;padding:10px;border-radius:10px;background:#170a10;color:#ffd970;font-size:14px;line-height:1.6}button.win{background:#1e9e5a;color:#fff}button.lose{background:#b3261e;color:#fff}
+.row{display:flex;gap:8px}.row button{flex:1}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #6b2438;background:#170a10;color:#fff;margin:6px 0 12px;font-size:15px}
+label{font-size:13px;color:#ffd970}
+.badge{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700;background:#8a6d00}
+.b-win{background:#1e9e5a}.b-lose{background:#b3261e}.b-paid{background:#1565c0}
+.claim{border-top:1px solid #6b2438;padding:10px 0}.claim img{margin-top:8px}
+.locked{padding:34px 14px;text-align:center;border:2px dashed #d4af37;border-radius:12px;color:#ffd970;line-height:1.8;background:#170a10;font-size:15px}.locked b{font-size:34px;display:block}.receiptBox{border:2px solid #1e9e5a;background:#10251a}.steps{line-height:1.9;font-size:14px;margin:8px 0}.noimg{padding:26px 12px;text-align:center;border:2px dashed #8a6d00;border-radius:12px;color:#ffd970;line-height:1.7}.preview{display:none;width:100%;border-radius:12px;margin:0 0 12px}.msg{text-align:center;padding:30px 16px;opacity:.9;line-height:1.7}
+</style></head><body>
+<header><img loading="lazy" decoding="async" src="data:image/jpeg;base64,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"><h1>KM Channel ကဒ်ရောင်း</h1><div class="sub">ရက်ပြည့်ကစားပါ၊ ကတိတည်ပါ · v14</div></header>
+<div class="tabs"><button type="button" id="tabUser" class="on">🎴 ကဒ်ယူမယ်</button><button type="button" id="tabAdmin" style="display:none">🛠 Admin</button></div>
+<main><div id="view"><div class="msg">ဖွင့်နေပါတယ်…</div></div></main>
+<script>
+const API="https://gqabcxkcxpcgmzdsvitf.supabase.co/functions/v1/km-card-sales";
+const tg=window.Telegram?.WebApp;
+const initData=tg?.initData||new URLSearchParams(location.hash.slice(1)).get("tgWebAppData")||"";
+let D=null,tab="user",draft=null,flash="",adding=false;
+async function api(action,extra={}){
+  const big=["add_card","receipt","update_card_image","upload_chunk"].includes(action);
+  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),big?40000:15000);
+  try{
+    const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},signal:ctl.signal,body:JSON.stringify({action,initData,...extra})});
+    const j=await r.json().catch(()=>({})); if(!r.ok) throw (j&&Object.keys(j).length?j:{error:"http_"+r.status}); return j;
+  }catch(e){ if(e?.name==="AbortError") throw {error:"timeout"};
+    if(e instanceof TypeError) throw {error:"network"}; throw e; }
+  finally{clearTimeout(timer);}
+}
+let loading=false;
+async function load(){
+  if(loading)return; loading=true;
+  const view=document.getElementById("view");
+  try{
+    if(!initData){view.innerHTML='<div class="msg">Telegram bot ထဲကနေ ဖွင့်ပေးပါ။<br>@KM_83_bot</div>';return;}
+    try{const c=JSON.parse(localStorage.getItem("kmcs_cache_v14")||"null");
+      if(c&&c.cards){D=c;if(D.isAdmin)document.getElementById("tabAdmin").style.display="";render();}}catch(_){}
+    let lastErr=null;
+    for(let i=1;i<=3;i++){
+      if(!D)view.innerHTML='<div class="msg">ဖွင့်နေပါတယ်…'+(i>1?"<br>လိုင်းနှေးနေလို့ ပြန်ကြိုးစားနေပါတယ် ("+i+"/3)":"")+'</div>';
+      try{D=await api("list");lastErr=null;
+        try{localStorage.setItem("kmcs_cache_v14",JSON.stringify(D));}catch(_){}
+        break;}
+      catch(e){lastErr=e;
+        if(["setup_needed","bad_init_data"].includes(e?.error))break;
+        if(i<3)await new Promise(r=>setTimeout(r,i*1200));}
+    }
+    if(lastErr&&D){render();return;}
+    if(lastErr){
+      const m=lastErr.error==="setup_needed"?"ပြင်ဆင်နေဆဲပါ၊ ခဏနေမှ ပြန်ဖွင့်ပေးပါ。"
+        :lastErr.error==="timeout"?"လိုင်းနှေးလို့ အချိန်ကြာသွားပါတယ်။"
+        :"ဖွင့်မရပါ ("+(lastErr.error||"network")+").";
+      view.innerHTML='<div class="msg">'+m+'<br><br><button type="button" class="act" id="retryLoad">🔄 ပြန်ဖွင့်မယ်</button></div>';
+      document.getElementById("retryLoad")?.addEventListener("click",load);
+      return;
+    }
+    if(D.isAdmin)document.getElementById("tabAdmin").style.display="";
+    render();
+  }finally{loading=false;}
+}
+function show(t){tab=t;document.getElementById("tabUser").className=t==="user"?"on":"";document.getElementById("tabAdmin").className=t==="admin"?"on":"";render();}
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const stLabel={pending:"စောင့်ကြည့်ဆဲ",win_unpaid:"🎉 အောင် — ပြေစာပို့ရန်",receipt_sent:"🧾 ပြေစာပို့ပြီး — အတည်ပြုစောင့်",paid:"✅ ငွေချေပြီး",lose:"မအောင်"};
+const stClass={pending:"",win_unpaid:"b-win",receipt_sent:"",paid:"b-paid",lose:"b-lose"};
+function cardMeta(c){return (c.kind==="3day"?"၃ ရက်မွေး":"၁ ရက်")+" · "+c.sale_date+(c.kind==="3day"?" → "+c.end_date:"")+(c.session?" · "+c.session:"");}
+function render(){ tab==="admin"?renderAdmin():renderUser(); }
+function renderUser(){
+  const blocked=D.claims.find(c=>["win_unpaid","receipt_sent"].includes(c.status));
+  let h="";
+  if(blocked){
+    const c=D.cards.find(x=>x.id===blocked.card_id);
+    h+='<div class="card receiptBox"><b>🎉 ကဒ်အောင်ထားပါတယ် — ပြေစာ ဒီနေရာက ပို့ပါ</b><div class="meta">'+esc(c?.title||"")+' · '+(c?c.price.toLocaleString():"")+' ကျပ်</div>';
+    if(blocked.status==="win_unpaid")h+='<div class="steps">၁) ငွေလွှဲပါ<br>၂) အောက်မှာ ပြေစာပုံ ရွေးပါ (preview ပေါ်လာမယ်)<br>၃) <b>🧾 ပြေစာ ပို့မယ်</b> ခလုတ် နှိပ်ပါ</div><label>ငွေလွှဲပြေစာ ပုံ ရွေးပါ</label><input type="file" accept="image/*" id="rcpt" data-preview="rcptPreview"><img class="preview" id="rcptPreview"><button type="button" class="act win" data-action="receipt" data-id="'+blocked.id+'">🧾 ပြေစာ ပို့မယ်</button><div class="status" id="rcptStatus" style="display:none"></div><div class="meta">Chat ထဲ ပို့စရာမလိုပါ — ဒီ App ထဲကပဲ ပို့ပါ။ Admin အတည်ပြုပြီးမှ နောက်ကဒ် ယူနိုင်ပါမယ်။</div>';
+    else h+='<div class="meta">🧾 ပြေစာ ပို့ပြီးပါပြီ။ Admin အတည်ပြုတာ စောင့်ပေးပါ။ အတည်ပြုရင် bot က စာပို့ပေးပါမယ်။</div>';
+    h+='</div>';
+  }
+  const open=D.cards.filter(c=>!c.result);
+  h+=open.length?open.map(c=>{
+    const mine=D.claims.find(x=>x.card_id===c.id);
+    return '<div class="card">'+(mine&&c.image_url?'<img loading="lazy" decoding="async" src="'+c.image_url+'">':!mine?'<div class="locked"><b>🔒</b>ကဒ်ပုံ ဖျောက်ထားပါတယ်<br><b style="font-size:15px">“ဒီကဒ် ယူမယ်” နှိပ်ပြီးမှ ပုံပေါ်လာပါမယ်</b></div>':'<div class="noimg">🖼 ကဒ်ပုံ တင်နေဆဲပါ<br>Admin ကို ပြောပေးပါ။</div>')+'<div style="margin-top:10px"><b>'+esc(c.title)+'</b></div><div class="meta">'+cardMeta(c)+'</div><div class="price">'+c.price.toLocaleString()+' ကျပ်</div>'
+      +(mine?'<button type="button" class="act" disabled>✅ ယူပြီးပြီ</button> <span class="badge '+stClass[mine.status]+'">'+stLabel[mine.status]+'</span>'
+        :'<button type="button" class="act claimBtn" data-claim-id="'+c.id+'" '+(blocked?"disabled":"")+'>🎴 ဒီကဒ် ယူမယ်</button><div class="status" id="claimStatus'+c.id+'" style="display:none"></div>'+(blocked?'<div class="meta">အရင်ကဒ် ပြေစာ အရင်ပို့ပါ။</div>':""))
+      +'</div>';}).join(""):'<div class="msg">အခု ရောင်းကဒ် မရှိသေးပါ။</div>';
+  const past=D.claims.filter(c=>["paid","lose"].includes(c.status));
+  if(past.length)h+='<div class="card"><b>မှတ်တမ်း</b>'+past.map(x=>{const c=D.cards.find(y=>y.id===x.card_id);return '<div class="claim">'+esc(c?.title||"ကဒ်")+' <span class="badge '+stClass[x.status]+'">'+stLabel[x.status]+'</span></div>';}).join("")+'</div>';
+  document.getElementById("view").innerHTML=h;
+}
+function renderAdmin(){
+  const today=new Date().toISOString().slice(0,10);
+  const d=draft||{title:"",kind:"1day",session:"",date:today,price:""};
+  const open=D.cards.filter(c=>!c.result);
+  let h='<div class="card"><b>➕ ကဒ်အသစ် / နောက်အမျိုးအစား ထပ်တင်မယ်</b>'
+   +'<div class="meta">ကဒ်အမျိုးမျိုး တပြိုင်နက် ဖွင့်ရောင်းလို့ရပါတယ်။ အခု ဖွင့်ထားတာ '+open.length+' ကဒ်'
+   +(open.length?" ("+open.map(c=>esc(c.title)+" · "+(c.kind==="3day"?"၃ ရက်":"၁ ရက်")).join("၊ ")+")":"")+'</div>'
+   +(flash?'<div class="status">'+esc(flash)+'</div>':"")
+   +'<label>ခေါင်းစဉ်</label><input id="aTitle" placeholder="ဥပမာ မနက်ကဒ် / ၃ ရက်မွေး" value="'+esc(d.title)+'">'
+   +'<label>အမျိုးအစား</label><select id="aKind"><option value="1day"'+(d.kind==="1day"?" selected":"")+'>၁ ရက်</option><option value="3day"'+(d.kind==="3day"?" selected":"")+'>၃ ရက်မွေး</option></select>'
+   +'<label>နေ့ (AM/PM)</label><select id="aSession"><option value=""'+(!d.session?" selected":"")+'>နေကုန်</option><option'+(d.session==="AM"?" selected":"")+'>AM</option><option'+(d.session==="PM"?" selected":"")+'>PM</option></select>'
+   +'<label>စရက်</label><input type="date" id="aDate" value="'+esc(d.date||today)+'">'
+   +'<label>ဈေး (ကျပ်)</label><input type="number" inputmode="numeric" id="aPrice" placeholder="20000" value="'+esc(d.price)+'">'
+   +'<label>ကဒ်ပုံ (မဖြစ်မနေ)</label><input type="file" accept="image/*" id="aImg" data-preview="aPreview"><img class="preview" id="aPreview">'
+   +'<button type="button" class="act" id="addBtn" data-action="add">➕ ကဒ် တင်မယ်</button><div class="status" id="addStatus" style="display:none"></div></div>';
+  h+=D.cards.map(c=>{
+    const claims=(D.allClaims||[]).filter(x=>x.card_id===c.id);
+    return '<div class="card">'+(c.image_url?'<img loading="lazy" decoding="async" src="'+c.image_url+'">':c.result?'':'<div class="noimg">⚠️ ဒီကဒ် ပုံမပါသေးဘူး — အောက်မှာ ပုံရွေးပြီး တပ်ပါ။</div><input type="file" accept="image/*" id="fixImg'+c.id+'" data-preview="fixPreview'+c.id+'"><img class="preview" id="fixPreview'+c.id+'"><button type="button" class="act" data-action="attach" data-id="'+c.id+'">🖼 ပုံ တပ်မယ်</button><div class="status" id="fixStatus'+c.id+'" style="display:none"></div>')+'<div style="margin-top:10px"><b>'+esc(c.title)+'</b> <span class="badge '+(c.result==="win"?"b-win":c.result==="lose"?"b-lose":"")+'">'+(c.result==="win"?"အောင်":c.result==="lose"?"မအောင်":"စောင့်ကြည့်ဆဲ")+'</span></div>'
+     +'<div class="meta">'+cardMeta(c)+' · '+c.price.toLocaleString()+' ကျပ် · ယူသူ '+claims.length+' ယောက်</div>'
+     +(!c.result?'<div class="row"><button type="button" class="act win" data-action="result" data-id="'+c.id+'" data-result="win">✅ အောင်</button><button type="button" class="act lose" data-action="result" data-id="'+c.id+'" data-result="lose">❌ မအောင်</button></div>'
+        +(c.kind==="3day"?'<div class="meta">၃ ရက်ကဒ် — ရက်ချိန်း ('+c.end_date+') ပြည့်မှ မှတ်ပါ။</div>':""):"")
+     +'<button type="button" class="act lose" data-action="delete" data-id="'+c.id+'">🗑 ဒီကဒ် ဖျက်မယ်</button><div class="status" id="delStatus'+c.id+'" style="display:none"></div>'
+     +claims.map(x=>'<div class="claim">'+esc(x.name||x.telegram_user_id)+' <span class="badge '+stClass[x.status]+'">'+stLabel[x.status]+'</span>'
+        +(x.receipt_url?'<img loading="lazy" decoding="async" src="'+x.receipt_url+'">':"")
+        +(x.status==="receipt_sent"?'<button type="button" class="act" data-action="approve" data-id="'+x.id+'">✅ ပြေစာ အတည်ပြုမယ်</button>':"")+'</div>').join("")
+     +'</div>';}).join("");
+  document.getElementById("view").innerHTML=h;
+}
+function saveDraft(){const g=id=>document.getElementById(id)?.value;
+  if(document.getElementById("aTitle"))draft={title:g("aTitle")||"",kind:g("aKind")||"1day",session:g("aSession")||"",date:g("aDate")||"",price:g("aPrice")||""};}
+function previewImg(input,id){const f=input.files?.[0],el=document.getElementById(id);if(!f||!el)return;el.src=URL.createObjectURL(f);el.style.display="block";}
+function fileDataURL(f){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(f);});}
+async function readImg(id){const f=document.getElementById(id)?.files?.[0];if(!f)return null;
+  try{
+    let bmp=null;
+    if(window.createImageBitmap){try{bmp=await createImageBitmap(f);}catch(_){}}
+    if(!bmp){bmp=await new Promise((res,rej)=>{const img=new Image();img.onload=()=>res(img);img.onerror=rej;img.src=URL.createObjectURL(f);});}
+    // Small target (~300KB) so slow VPN links can finish; numbers stay readable at 800px.
+    let best=null;
+    for(const maxDim of [800,720,640,560,480]){
+      const w=bmp.width,h=bmp.height,sc=Math.min(1,maxDim/Math.max(w,h));
+      const cv=document.createElement("canvas");cv.width=Math.max(1,Math.round(w*sc));cv.height=Math.max(1,Math.round(h*sc));
+      cv.getContext("2d").drawImage(bmp,0,0,cv.width,cv.height);
+      for(const q of [0.72,0.6,0.5,0.4,0.32]){const d=cv.toDataURL("image/jpeg",q);
+        if(d.startsWith("data:image/")&&d.length>1000){
+          if(!best||d.length<best.length)best=d;
+          if(d.length<420000)return d;}}
+    }
+    if(best)return best;
+  }catch(_){}
+  if(f.size<300000){const d=await fileDataURL(f).catch(()=>null);
+    if(d&&String(d).startsWith("data:image/"))return d;}
+  return null;}
+// Chunked upload with per-chunk retry + progress: one dropped piece no longer kills the whole image.
+async function uploadImage(dataUrl,say){
+  const SIZE=48000,total=Math.ceil(dataUrl.length/SIZE);
+  const uploadId=Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+  for(let i=0;i<total;i++){
+    const piece=dataUrl.slice(i*SIZE,(i+1)*SIZE);
+    let lastErr=null;
+    for(let t=1;t<=5;t++){
+      try{await api("upload_chunk",{uploadId,idx:i,total,data:piece});lastErr=null;break;}
+      catch(e){lastErr=e;
+        if(!["network","timeout"].includes(e?.error))throw e;
+        if(say)say("လိုင်းနှေးနေလို့ ပြန်ကြိုးစားနေပါတယ်… ("+Math.round(i/total*100)+"%)");
+        if(t<5)await new Promise(r=>setTimeout(r,t*1500));}
+    }
+    if(lastErr)throw lastErr;
+    if(say)say("ပုံ တင်နေပါတယ်… "+Math.round((i+1)/total*100)+"%");
+  }
+  return {uploadId,chunks:total};
+}
+async function apiRetry(action,extra,tries=3){
+  let lastErr=null;
+  for(let t=1;t<=tries;t++){
+    try{return await api(action,extra);}
+    catch(e){lastErr=e;
+      if(!["network","timeout"].includes(e?.error)||t===tries)throw e;
+      await new Promise(r=>setTimeout(r,t*1500));}
+  }
+  throw lastErr;
+}
+function showMsg(m){try{tg?.showAlert?tg.showAlert(m):alert(m);}catch(_){alert(m);}}
+async function claimCard(id,btn){
+  const st=document.getElementById("claimStatus"+id);
+  const say=m=>{if(st){st.style.display="";st.textContent=m;}};
+  if(btn){btn.disabled=true;btn.textContent="ယူနေပါတယ်…";}
+  say("ယူနေပါတယ်…");
+  try{await api("claim",{cardId:Number(id)});say("✅ ကဒ် ယူပြီးပါပြီ — ကဒ်ပုံ ပေါ်လာပါမယ်။");showMsg("✅ ကဒ် ယူပြီးပါပြီ။ ကဒ်ပုံ ပေါ်လာပါမယ်။");await load();}
+  catch(e){
+    const m=e?.error==="receipt_required"?"အရင်ကဒ် ပြေစာ အရင်ပို့ပါ။"
+      :e?.error==="already_claimed"?"ဒီကဒ်ကို ယူပြီးသားပါ။"
+      :e?.error==="card_closed"?"ဒီကဒ် ပိတ်သွားပါပြီ။"
+      :e?.error==="timeout"?"လိုင်းနှေးလို့ အချိန်ကြာသွားပါတယ်၊ ပြန်နှိပ်ကြည့်ပါ။":"ယူမရပါ ("+(e?.error||e?.message||"network")+"). ပြန်နှိပ်ကြည့်ပါ။";
+    say("⚠️ "+m);showMsg(m);
+    if(btn){btn.disabled=false;btn.textContent="🎴 ဒီကဒ် ယူမယ်";}
+  }
+}
+document.getElementById("tabUser").addEventListener("click",()=>show("user"));
+document.getElementById("tabAdmin").addEventListener("click",()=>show("admin"));
+document.getElementById("view").addEventListener("input",saveDraft);
+document.getElementById("view").addEventListener("change",e=>{
+  saveDraft();
+  if(e.target.matches?.('input[type="file"][data-preview]'))previewImg(e.target,e.target.dataset.preview);
+});
+document.getElementById("view").addEventListener("click",e=>{
+  const b=e.target.closest?.("button"); if(!b||b.disabled)return;
+  if(b.classList.contains("claimBtn"))return claimCard(b.dataset.claimId,b);
+  const a=b.dataset.action,id=Number(b.dataset.id);
+  if(a==="add")addCard(b);
+  else if(a==="attach")attachImage(id,b);
+  else if(a==="result")setResult(id,b.dataset.result);
+  else if(a==="approve")approve(id);
+  else if(a==="receipt")sendReceipt(id,b);
+  else if(a==="delete")deleteCard(id,b);
+});
+async function sendReceipt(id,btn){const st=document.getElementById("rcptStatus");
+  const say=m=>{if(st){st.style.display="";st.textContent=m;}};
+  const d=await readImg("rcpt");if(!d){say("⚠️ အရင် ပြေစာပုံ ရွေးပါ။");showMsg("ပြေစာပုံ ရွေးပါ။");return;}
+  if(btn){btn.disabled=true;btn.textContent="ပြေစာ ပို့နေပါတယ်…";}
+  say("ပြေစာ ပို့နေပါတယ်…");
+  try{const up=await uploadImage(d,m=>{say(m);if(btn)btn.textContent=m;});
+    const r=await apiRetry("receipt",{claimId:id,...up});
+    if(!r.ok)throw {error:"receipt_rejected"};
+    say("✅ ပြေစာ ပို့ပြီးပါပြီ။ Admin အတည်ပြုတာ စောင့်ပေးပါ။");
+    showMsg("✅ ပြေစာ ပို့ပြီးပါပြီ။ Admin အတည်ပြုတာ စောင့်ပေးပါ။");await load();}
+  catch(e){say("⚠️ ပြေစာ ပို့မရပါ ("+(e?.error||"network")+"). ပုံရွေးထားတာ မပျက်ဘူး၊ လိုင်းကောင်းမှ ပြန်နှိပ်ပါ။");
+    if(btn&&document.contains(btn)){btn.disabled=false;btn.textContent="🧾 ပြေစာ ပို့မယ်";}}}
+async function addCard(btn){
+  if(adding)return;
+  saveDraft();
+  const st=document.getElementById("addStatus");
+  const say=m=>{if(st){st.style.display="";st.textContent=m;st.scrollIntoView({behavior:"smooth",block:"center"});}};
+  const title=(draft.title||"").trim(),price=Number(draft.price);
+  if(!title){say("⚠️ ခေါင်းစဉ် ရေးပါ။");document.getElementById("aTitle")?.focus();return;}
+  if(!draft.date){say("⚠️ စရက် ရွေးပါ။");return;}
+  if(!price||price<=0){say("⚠️ ဈေး ထည့်ပါ။");document.getElementById("aPrice")?.focus();return;}
+  adding=true;
+  try{
+    const d=await readImg("aImg");
+    if(!d){say("⚠️ ကဒ်ပုံ မပါသေးဘူး / ပုံဖတ်မရဘူး။ ပုံရွေးပြီး preview ပေါ်မှ တင်ပါ။");showMsg("ကဒ်ပုံ ရွေးပါ။");return;}
+    if(btn){btn.disabled=true;btn.textContent="တင်နေပါတယ်…";}
+    say("ပုံ ချုံ့ပြီး အပိုင်းခွဲ တင်နေပါတယ်…");
+    const up=await uploadImage(d,say);
+    say("ကဒ် သိမ်းနေပါတယ်…");
+    const r=await apiRetry("add_card",{title,kind:draft.kind,session:draft.session||null,
+      date:draft.date,price,...up});
+    if(!(r.card?.has_image||r.card?.image_url))throw {error:"image_missing"};
+    flash="✅ “"+title+"” ("+(draft.kind==="3day"?"၃ ရက်မွေး":"၁ ရက်")+") တင်ပြီးပြီ။ နောက်အမျိုးအစား ထပ်တင်ချင်ရင် ခေါင်းစဉ်/အမျိုးအစား/ပုံ ပြောင်းပြီး ထပ်နှိပ်ပါ။";
+    draft={...draft,title:""}; tab="admin";
+    await load(); window.scrollTo({top:0,behavior:"smooth"});
+  }catch(e){say("⚠️ တင်မရပါ ("+(e?.error==="network"?"လိုင်းပြတ်သွားပါတယ်":e?.error||e?.message||"network")+"). ပုံရွေးထားတာ မပျက်ဘူး၊ ပြန်နှိပ်ကြည့်ပါ။");}
+  finally{adding=false;const b2=document.getElementById("addBtn");
+    if(b2&&b2===btn){b2.disabled=false;b2.textContent="➕ ကဒ် တင်မယ်";}}
+}
+async function attachImage(id,btn){if(btn)btn.disabled=true;const st=document.getElementById("fixStatus"+id);
+  const say=m=>{if(st){st.style.display="";st.textContent=m;}};
+  const d=await readImg("fixImg"+id);
+  if(!d){say("⚠️ ပုံရွေးပါ / ပုံဖတ်မရဘူး။");return;}
+  say("ပုံ တပ်နေပါတယ်…");
+  try{const up=await uploadImage(d,say);
+    await apiRetry("update_card_image",{cardId:id,...up});say("✅ ပုံ တပ်ပြီးပြီ။");await load();}
+  catch(e){say("⚠️ တပ်မရပါ ("+(e?.error||"network")+").");}finally{if(btn&&document.contains(btn))btn.disabled=false;}}
+async function setResult(id,r){if(!confirm(r==="win"?"အောင်လို့ မှတ်မလား?":"မအောင်လို့ မှတ်မလား?"))return;
+  await api("set_result",{cardId:id,result:r});await load();}
+async function approve(id){await api("approve_receipt",{claimId:id});await load();}
+async function deleteCard(id,btn){
+  const c=D.cards.find(x=>x.id===id); if(!c)return;
+  const n=(D.allClaims||[]).filter(x=>x.card_id===id).length;
+  const label="“"+c.title+"” · "+cardMeta(c)+" · "+c.price.toLocaleString()+" ကျပ်";
+  if(!confirm("ဒီကဒ် ဖျက်မလား?\n"+label+(n?"\nယူထားသူ "+n+" ယောက်ရဲ့ မှတ်တမ်းပါ ပျက်မယ်။":"")+"\nပြန်ယူလို့ မရပါ။"))return;
+  const st=document.getElementById("delStatus"+id);
+  if(btn){btn.disabled=true;btn.textContent="ဖျက်နေပါတယ်…";}
+  if(st){st.style.display="";st.textContent="ဖျက်နေပါတယ်…";}
+  try{await api("delete_card",{cardId:id});
+    flash="🗑 "+label+" ဖျက်ပြီးပြီ။"; tab="admin"; await load();}
+  catch(e){if(st)st.textContent="⚠️ ဖျက်မရပါ ("+(e?.error||"network")+").";
+    if(btn&&document.contains(btn)){btn.disabled=false;btn.textContent="🗑 ဒီကဒ် ဖျက်မယ်";}}
+}
+load();
+</script></body></html>
